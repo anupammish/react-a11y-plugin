@@ -1,0 +1,65 @@
+{
+  "name": "react-a11y-annotator",
+  "version": "0.1.0",
+  "description": "Developer-friendly accessibility auditor for React apps. Highlights a11y issues with clear suggestions during development.",
+  "keywords": [
+    "react",
+    "accessibility",
+    "a11y",
+    "axe",
+    "react-plugin",
+    "react-tools",
+    "wcag",
+    "frontend",
+    "developer-experience"
+  ],
+  "author": "Anupam Mishra",
+  "license": "MIT",
+  "type": "module",
+  "private": false,
+  "main": "dist/react-a11y-annotator.cjs.js",
+  "module": "dist/react-a11y-annotator.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/react-a11y-annotator.es.js",
+      "require": "./dist/react-a11y-annotator.cjs.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anupammish/react-a11y-annotator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anupammish/react-a11y-annotator/issues"
+  },
+  "homepage": "https://github.com/anupammish/react-a11y-annotator#readme",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ."
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "@axe-core/react": "^4.11.0",
+    "axe-core": "^4.11.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@vitejs/plugin-react": "^5.1.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "vite": "^7.2.4"
+  },
+  "directories": {
+    "example": "example"
+  }
+}
